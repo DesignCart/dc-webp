@@ -26,3 +26,8 @@ Lightweight and fully automatic — no settings needed.
 
 = 1.0.0 =
 * Initial release — automatic WebP conversion for WordPress and WooCommerce images.
+
+<hr>
+<p>🔗 website: <a href="https://www.designcart.pl/">Design Cart</a>
+<p>👨‍💻 author: <a href="https://www.designcart.pl/pawel-nosko.html">Paweł Nosko</a></p>
+<p>Project page: <a href="https://www.designcart.pl/laboratorium/251-dc-webp-automatyczna-konwersja-obrazow-do-webp-w-wordpress-i-woocommerce.html">DC Webp | WordPress i WooCommerce</a></p>
